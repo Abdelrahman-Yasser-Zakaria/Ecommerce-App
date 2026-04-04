@@ -3,9 +3,10 @@ import { useState } from "react";
 import { HeartFill } from "react-bootstrap-icons";
 
 const Card = ({ product }) => {
+  const [isFavorite, setIsFavorite] = useState(false);
+
   if (!product) return null;
   const { title, price, thumbnail, description, category } = product;
-  const [isFavorite, setIsFavorite] = useState(false);
 
   const toggleFavorite = (e) => {
     e.preventDefault();
